@@ -1,0 +1,5 @@
+- nie in main committen
+- alles als PR
+- muss mindestens ein Review geben
+- muss getested sein
+- PR muss gemerged sein
